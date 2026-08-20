@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Quick Navigation
+##  Quick Navigation
 
 - [[Getting Started]] - How to install and set up the library.
 - [[Basic Usage]] - Simple static and dynamic blobs.
